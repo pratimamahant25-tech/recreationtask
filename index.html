@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Masti Ki Pathshala</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+
+</head>
+
+<body>
+
+    <!-- WELCOME PAGE -->
+
+    <section id="homePage">
+
+        <nav class="navbar">
+            <h2>Masti Ki Pathshala</h2>
+
+            <button id="openPortalBtn">
+                Open Portal →
+            </button>
+        </nav>
+
+        <div class="hero">
+
+            <div class="hero-content">
+
+                <p>OUR CAMPUS · OUR COMMUNITY</p>
+
+                <h1>
+                    One campus,<br>
+                    <span>many interests,</span><br>
+                    endless joy!
+                </h1>
+
+                <p>
+                    Students, clubs, attendance and campus activities
+                    – everything in one place.
+                </p>
+
+                <button id="exploreBtn">
+                    Explore the Portal →
+                </button>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="image.png"
+                    alt="NavGurukul Campus Community"
+                >
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN APPLICATION -->
+
+    <section id="appPage" class="hidden">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <h2>Masti Ki<br>Pathshala</h2>
+
+            <p> CAMPUS SPACE </p>
+
+            <nav>
+
+                <button data-page="dashboard">Dashboard</button>
+
+                <button data-page="students">Students</button>
+
+                <button data-page="clubs">Clubs</button>
+
+                <button data-page="attendance">Attendance</button>
+
+                <button data-page="leaves">Leave Management</button>
+
+                <button data-page="club-requests">
+                    Club Change Requests
+                </button>
+
+                <button data-page="profile-requests">
+                    Profile Correction Requests
+                </button>
+
+                <button data-page="reports">Reports</button>
+
+                <button data-page="settings">Settings</button>
+
+            </nav>
+
+            <button id="homeBtn">← Welcome Page</button>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content">
+
+            <header class="main-header">
+
+                <div>
+                    <p>MASTI KI PATHSHALA</p>
+                    <h1 id="pageTitle">Dashboard</h1>
+                </div>
+
+                <div class="user-info">
+
+                    <span id="userName">Guest</span>
+
+                    <span id="userRole">Not logged in</span>
+
+                </div>
+
+            </header>
+
+
+            <!-- DASHBOARD -->
+
+            <section id="dashboard" class="page">
+
+                <div class="welcome-card">
+
+                    <p>WELCOME TO YOUR CAMPUS SPACE</p>
+
+                    <h2>Everything in one place.</h2>
+
+                    <p>
+                        Your clubs, attendance and campus activities.
+                    </p>
+
+                </div>
+
+                <div id="dashboardSummary"></div>
+
+            </section>
+
+
+            <!-- STUDENTS -->
+
+            <section id="students" class="page hidden">
+
+                <h2>Student Management</h2>
+
+                <div id="studentFormContainer"></div>
+
+                <div id="studentList"></div>
+
+            </section>
+
+
+            <!-- CLUBS -->
+
+            <section id="clubs" class="page hidden">
+
+                <h2>Campus Clubs</h2>
+
+                <div id="clubList"></div>
+
+            </section>
+
+
+            <!-- ATTENDANCE -->
+
+            <section id="attendance" class="page hidden">
+
+                <h2>Daily Attendance</h2>
+
+                <p>Attendance Window: 5:00 PM – 6:00 PM IST</p>
+
+                <div id="attendanceStatus"></div>
+
+                <div id="attendanceFormContainer"></div>
+
+                <div id="attendanceRecords"></div>
+
+            </section>
+
+
+            <!-- LEAVE MANAGEMENT -->
+
+            <section id="leaves" class="page hidden">
+
+                <h2>Leave Management</h2>
+
+                <div id="leaveFormContainer"></div>
+
+                <div id="leaveRequests"></div>
+
+            </section>
+
+
+            <!-- CLUB CHANGE REQUESTS -->
+
+            <section id="club-requests" class="page hidden">
+
+                <h2>Club Change Requests</h2>
+
+                <p>
+                    Google Forms responses will appear here
+                    after integration.
+                </p>
+
+                <div id="clubChangeRequests"></div>
+
+            </section>
+
+
+            <!-- PROFILE CORRECTION REQUESTS -->
+
+            <section id="profile-requests" class="page hidden">
+
+                <h2>Profile Correction Requests</h2>
+
+                <div id="profileRequests"></div>
+
+            </section>
+
+
+            <!-- REPORTS -->
+
+            <section id="reports" class="page hidden">
+
+                <h2>Reports</h2>
+
+                <div id="reportFilters"></div>
+
+                <div id="reportContent"></div>
+
+                <div id="reportDownloads"></div>
+
+            </section>
+
+
+            <!-- SETTINGS -->
+
+            <section id="settings" class="page hidden">
+
+                <h2>Settings</h2>
+
+                <div id="settingsContent"></div>
+
+            </section>
+
+        </main>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

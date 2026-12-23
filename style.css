@@ -1,0 +1,380 @@
+
+:root {
+    --terracotta: #C0624A;
+    --sand: #E8D5B0;
+    --sage: #7A8A6A;
+    --taupe: #B0987A;
+    --espresso: #3D2B1F;
+
+    --background: #F8F5EF;
+    --white: #FFFEFC;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--espresso);
+}
+
+button, input, select, textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 18px;
+    background: var(--terracotta);
+    color: white;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: var(--espresso);
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* WELCOME PAGE */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    border-bottom: 1px solid #ded5c8;
+}
+
+.navbar h2 {
+    font-size: 22px;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+    padding: 65px 7%;
+}
+
+.hero-content > p:first-child {
+    color: var(--sage);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 5vw, 68px);
+    line-height: 1.12;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--terracotta);
+    font-style: italic;
+}
+
+.hero-content > p:last-of-type {
+    max-width: 420px;
+    color: #75685d;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    background: var(--sand);
+    padding: 12px;
+    border-radius: 7px;
+}
+
+.hero-image img {
+    width: 100%;
+    display: block;
+    border-radius: 4px;
+}
+
+/* APPLICATION LAYOUT */
+
+#appPage {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    background: var(--espresso);
+    color: white;
+    padding: 28px 17px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    line-height: 1.4;
+    margin: 0 8px 35px;
+}
+
+.sidebar > p {
+    color: var(--taupe);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin: 0 8px 15px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.sidebar nav button {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    color: #eee5dc;
+    padding: 13px 12px;
+    font-size: 13px;
+}
+
+.sidebar nav button:hover,
+.sidebar nav button.active {
+    background: #604638;
+}
+
+#homeBtn {
+    margin-top: auto;
+    background: transparent;
+    color: var(--sand);
+    text-align: left;
+    border-top: 1px solid #68564b;
+    border-radius: 0;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 32px clamp(18px, 4vw, 55px);
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #ded5c8;
+    margin-bottom: 25px;
+}
+
+.main-header p {
+    color: var(--sage);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin-bottom: 7px;
+}
+
+.main-header h1 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-align: right;
+    font-size: 13px;
+}
+
+#userRole {
+    color: var(--sage);
+    font-size: 11px;
+}
+
+/* DASHBOARD */
+
+.welcome-card {
+    padding: 30px;
+    border-radius: 7px;
+    background: var(--sand);
+    margin-bottom: 30px;
+}
+
+.welcome-card > p:first-child {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    color: var(--espresso);
+    margin-bottom: 12px;
+}
+
+.welcome-card h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.welcome-card > p:last-child {
+    color: #75685d;
+    font-size: 14px;
+}
+
+/* GENERAL PAGE */
+
+.page > h2 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin: 20px 0;
+}
+
+.panel {
+    background: var(--white);
+    border: 1px solid #e5ddd2;
+    border-radius: 7px;
+    padding: 22px;
+    margin: 20px 0;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--taupe);
+    border-radius: 5px;
+    background: white;
+    color: var(--espresso);
+}
+
+textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+form {
+    display: grid;
+    gap: 12px;
+    max-width: 550px;
+    margin: 20px 0;
+}
+
+label {
+    font-size: 13px;
+    color: var(--espresso);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+    background: white;
+}
+
+th, td {
+    padding: 13px;
+    text-align: left;
+    border-bottom: 1px solid #e8e0d5;
+    font-size: 13px;
+}
+
+th {
+    background: var(--sand);
+}
+
+.club-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.club {
+    padding: 16px;
+    border-radius: 5px;
+    background: #f3ede3;
+    border-left: 4px solid var(--sage);
+    font-size: 14px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    padding: 20px;
+    background: var(--white);
+    border: 1px solid #e5ddd2;
+    border-radius: 7px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 800px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    #appPage {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .sidebar nav {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .hero {
+        padding: 35px 6%;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .main-content {
+        padding: 20px 12px;
+    }
+
+    .club-list {
+        grid-template-columns: 1fr;
+    }
+
+    .main-header h1 {
+        font-size: 23px;
+    }
+}
+
